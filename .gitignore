@@ -13,3 +13,8 @@ venv/
 
 # Spark
 *.log
+
+
+# Secrets
+jobs/config/config.py
+.env
